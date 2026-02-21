@@ -1,0 +1,18 @@
+---
+id: 0
+name: Testnet deployment
+network: testnet
+stacks-node: "https://api.testnet.hiro.so"
+bitcoin-node: "http://blockstack:blockstacksystem@bitcoind.testnet.stacks.co:18332"
+plan:
+  batches:
+    - id: 0
+      transactions:
+        - contract-publish:
+            contract-name: LearningProgressTracker
+            expected-sender: ST3X71CX5T0T0P2YTKMXZYKCF36JB11BBRMHYFERC
+            cost: 50800
+            path: "contracts\\LearningProgressTracker.clar"
+            anchor-block-only: true
+            clarity-version: 3
+      epoch: "3.2"
